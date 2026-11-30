@@ -47,3 +47,11 @@ and authority continuity, scope never widened, nothing under a revoked grant, no
 omitted) is a separate AlgoVoi component, the commercial Orchestrator.
 
 Apache-2.0. Byte-identical to the TypeScript twin.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
+- [`algovoi-delegation-ref`](https://github.com/chopmob-cloud/algovoi-delegation-ref): content-addressed delegation references for Keystone
+- [`algovoi-revocation-ref`](https://github.com/chopmob-cloud/algovoi-revocation-ref): content-addressed revocation envelopes for Keystone
+<!-- related:end -->
